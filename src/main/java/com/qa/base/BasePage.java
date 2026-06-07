@@ -1,9 +1,14 @@
 package com.qa.base;
 
+import java.io.File;
 import java.io.FileInputStream;
+import java.io.IOException;
 import java.time.Duration;
 import java.util.Properties;
 
+import org.apache.commons.io.FileUtils;
+import org.openqa.selenium.OutputType;
+import org.openqa.selenium.TakesScreenshot;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.edge.EdgeDriver;
@@ -45,5 +50,20 @@ public static void initialization()
 driver.manage().window().maximize();
 driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(15));
 driver.get(p.getProperty("url"));
+}
+public String captureScreenshot(String testName) throws IOException {
+    File srcFile = ((TakesScreenshot) driver).getScreenshotAs(OutputType.FILE);
+    
+    
+    File folder = new File("screenshots");
+    if (!folder.exists()) {
+        folder.mkdir();
+    }
+    
+    String destinationPath = System.getProperty("user.dir") + "/screenshots/" + testName + ".png";
+    File destFile = new File(destinationPath);
+    
+    FileUtils.copyFile(srcFile, destFile);
+    return destinationPath; 
 }
 }
