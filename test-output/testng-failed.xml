@@ -5,7 +5,7 @@
     <classes>
       <class name="com.qa.tests.LoginTest">
         <methods>
-          <include name="loginTest"/>
+          <include name="loginTestUsingCredentials" invocation-numbers="1"/>
           <include name="tearDown"/>
           <include name="setup"/>
         </methods>

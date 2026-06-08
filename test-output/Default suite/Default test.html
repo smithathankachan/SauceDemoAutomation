@@ -55,11 +55,11 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>Default test</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>0/1/0</td>
+<td>Tests passed/Failed/Skipped:</td><td>6/1/0</td>
 </tr><tr>
-<td>Started on:</td><td>Sun Jun 07 21:51:46 BST 2026</td>
+<td>Started on:</td><td>Mon Jun 08 17:12:29 BST 2026</td>
 </tr>
-<tr><td>Total time:</td><td>9 seconds (9471 ms)</td>
+<tr><td>Total time:</td><td>51 seconds (51588 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -76,12 +76,12 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='com.qa.tests.LoginTest.loginTest()'><b>loginTest</b><br>Test class: com.qa.tests.LoginTest</td>
+<td title='com.qa.tests.LoginTest.loginTestUsingCredentials()'><b>loginTestUsingCredentials</b><br>Test class: com.qa.tests.LoginTest<br>Parameters: locked_out_user, secret_sauce</td>
 <td><div><pre>java.lang.AssertionError: Login test is failed: URL is not matched expected [true] but found [false]
 	at org.testng.Assert.fail(Assert.java:111)
 	at org.testng.Assert.failNotEquals(Assert.java:1590)
 	at org.testng.Assert.assertTrue(Assert.java:57)
-	at com.qa.tests.LoginTest.loginTest(LoginTest.java:41)
+	at com.qa.tests.LoginTest.loginTestUsingCredentials(LoginTest.java:82)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
@@ -108,12 +108,12 @@ function toggleAllBoxes() {
 	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
 	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-</pre></div><a href='#' onClick='toggleBox("stack-trace1254850252", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1254850252'><pre>java.lang.AssertionError: Login test is failed: URL is not matched expected [true] but found [false]
+</pre></div><a href='#' onClick='toggleBox("stack-trace1433627902", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1433627902'><pre>java.lang.AssertionError: Login test is failed: URL is not matched expected [true] but found [false]
 	at org.testng.Assert.fail(Assert.java:111)
 	at org.testng.Assert.failNotEquals(Assert.java:1590)
 	at org.testng.Assert.assertTrue(Assert.java:57)
-	at com.qa.tests.LoginTest.loginTest(LoginTest.java:41)
+	at com.qa.tests.LoginTest.loginTestUsingCredentials(LoginTest.java:82)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
@@ -141,8 +141,47 @@ function toggleAllBoxes() {
 	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 </pre></div></td>
-<td>2</td>
-<td>com.qa.tests.LoginTest@4a067c25</td></tr>
+<td>1</td>
+<td>com.qa.tests.LoginTest@1601e47</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.qa.tests.LoginTest.loginTestUsingCredentials()'><b>loginTestUsingCredentials</b><br>Test class: com.qa.tests.LoginTest<br>Parameters: performance_glitch_user, secret_sauce</td>
+<td></td>
+<td>6</td>
+<td>com.qa.tests.LoginTest@1601e47</td></tr>
+<tr>
+<td title='com.qa.tests.LoginTest.loginTest()'><b>loginTest</b><br>Test class: com.qa.tests.LoginTest</td>
+<td></td>
+<td>1</td>
+<td>com.qa.tests.LoginTest@1601e47</td></tr>
+<tr>
+<td title='com.qa.tests.LoginTest.loginTestUsingCredentials()'><b>loginTestUsingCredentials</b><br>Test class: com.qa.tests.LoginTest<br>Parameters: error_user, secret_sauce</td>
+<td></td>
+<td>1</td>
+<td>com.qa.tests.LoginTest@1601e47</td></tr>
+<tr>
+<td title='com.qa.tests.LoginTest.loginTestUsingCredentials()'><b>loginTestUsingCredentials</b><br>Test class: com.qa.tests.LoginTest<br>Parameters: problem_user, secret_sauce</td>
+<td></td>
+<td>1</td>
+<td>com.qa.tests.LoginTest@1601e47</td></tr>
+<tr>
+<td title='com.qa.tests.LoginTest.loginTestUsingCredentials()'><b>loginTestUsingCredentials</b><br>Test class: com.qa.tests.LoginTest<br>Parameters: standard_user, secret_sauce</td>
+<td></td>
+<td>1</td>
+<td>com.qa.tests.LoginTest@1601e47</td></tr>
+<tr>
+<td title='com.qa.tests.LoginTest.loginTestUsingCredentials()'><b>loginTestUsingCredentials</b><br>Test class: com.qa.tests.LoginTest<br>Parameters: visual_user, secret_sauce</td>
+<td></td>
+<td>1</td>
+<td>com.qa.tests.LoginTest@1601e47</td></tr>
 </table><p>
 </body>
 </html>
