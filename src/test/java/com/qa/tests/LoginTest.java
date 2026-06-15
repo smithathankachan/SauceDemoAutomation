@@ -72,7 +72,6 @@ public Object[][] getData() throws IOException {
 @Test(dataProvider = "loginData")
 public void loginTestUsingCredentials(String username, String password) {
     test = extent.createTest("Login Test: " + username);
-    
     logger.info(username+" Login test execution of started");
 	test.info("Attempting to log in with valid credentials");
 	
@@ -100,6 +99,35 @@ public void loginTestUsingCredentials(String username, String password) {
 		extent.flush();
         logger.info(username+"Login test execution ended");
     }
+}
+
+@Test
+public void invalidLoginTest() {
+	test = extent.createTest("Invalid Login Test");
+	logger.info("Invalid Login test execution started");
+	test.info("Attempting to log in with invalid credentials");
+
+	// use clearly invalid credentials
+	logpage.login("invalid_user", "invalid_pass");
+	try {
+		String err = logpage.getLoginErrorText();
+		Assert.assertFalse(err.isEmpty(), "Expected an error message for invalid login, but none was shown.");
+		test.pass("Invalid login produced error message: " + err);
+		logger.info("Invalid Login test passed");
+	} catch (AssertionError e) {
+		try {
+			String screenshotPath = captureScreenshot("invalidLogin_failure");
+			test.fail("Invalid login test failed: no error message", MediaEntityBuilder.createScreenCaptureFromPath(screenshotPath).build());
+		} catch (IOException ex) {
+			ex.printStackTrace();
+			test.fail("Failed to capture screenshot: " + ex.getMessage());
+		}
+		logger.error("Invalid login test failed", e.getMessage());
+		throw e;
+	} finally {
+		extent.flush();
+		logger.info("Invalid Login test execution ended");
+	}
 }
 @AfterMethod
 public void tearDown()

@@ -1,0 +1,169 @@
+package com.qa.tests;
+
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
+import org.testng.Assert;
+import org.testng.annotations.AfterMethod;
+import org.testng.annotations.BeforeMethod;
+import org.testng.annotations.Test;
+import java.io.IOException;
+
+import com.aventstack.extentreports.ExtentReports;
+import com.aventstack.extentreports.ExtentTest;
+import com.aventstack.extentreports.MediaEntityBuilder;
+import com.qa.base.BasePage;
+import com.qa.pages.HomePage;
+import com.qa.pages.LoginPage;
+import com.qa.utils.ExtentManager;
+
+public class HomePageTest extends BasePage{
+	HomePage homePage;
+    LoginPage loginPage;
+
+	public static final Logger logger=LogManager.getLogger(HomePageTest.class);
+ExtentReports extent = ExtentManager.getInstance();
+ExtentTest test;
+// This method will run before each test method to set up the test environment, including performing login to reach the HomePage.
+   @BeforeMethod
+	public void setup()
+	{
+		initialization();
+		// perform login first so HomePage is reachable
+		loginPage = new LoginPage();
+		loginPage.login(p.getProperty("username"), p.getProperty("password"));
+		// after successful login, initialize HomePage elements
+		homePage = new HomePage();
+	}
+	// This test will verify that the home page elements (logo, title, inventorylist) are displayed correctly after login.
+	@Test
+	public void verifyHomePageElements()
+	{
+		test = extent.createTest("Home Page Elements Test");
+		logger.info("Verifying home page elements");
+
+		try {
+			// logo
+			boolean isApplogo = homePage.isAppLogoDisplayed();
+			Assert.assertTrue(isApplogo, "App logo is not displayed on the home page");
+
+			// title
+			String expectedTitle = "Products"; // correct expected title
+			String actualTitle = homePage.getPageTitle();
+			Assert.assertEquals(actualTitle, expectedTitle, "Page title is not as expected");
+
+			// inventory
+			int inventoryCount = homePage.getInventoryCount();
+			Assert.assertTrue(inventoryCount > 0, "Inventory lists are not displayed on the home page");
+
+			// only mark pass if all assertions succeeded
+			test.pass("Home page elements validated: logo displayed, title= " + actualTitle + " , inventoryItems are displayed " + inventoryCount);
+			logger.info("Home page elements validated: title='" + actualTitle + "', inventoryItems are displayed " + inventoryCount);
+
+		} catch (AssertionError e) {
+			try {
+				String screenshotPath = captureScreenshot("homePage_failure");
+				test.fail("Home page validation failed: " + e.getMessage(), MediaEntityBuilder.createScreenCaptureFromPath(screenshotPath).build());
+			} catch (IOException ex) {
+				ex.printStackTrace();
+				test.fail("Home page validation failed and screenshot capture failed: " + ex.getMessage());
+			}
+			logger.error("Home page validation failed", e.getMessage());
+			throw e;
+		} finally {
+			extent.flush();
+			logger.info("Home page elements test execution ended");
+		}
+	}
+	// This test will verify that menubutton is clickable and menu items are visible after clicking the menu button.
+	@Test
+	public void menuButtonClickTest()
+	{
+		test = extent.createTest("Menu Button Click Test");
+		logger.info("Verifying menu button click functionality");
+
+		try {
+			homePage.clickMenuButton();
+			boolean isMenuVisible = homePage.isMenuItemsVisible(); // check if menu items are visible
+			Assert.assertTrue(isMenuVisible, "Menu items are not visible after clicking the menu button");
+			test.pass("Menu button click validated successfully, menu items are visible");
+			logger.info("Menu button click validated successfully, menu items are visible");
+		} catch (AssertionError e) {
+			try {
+				String screenshotPath = captureScreenshot("menuButton_failure");
+				test.fail("Menu button click validation failed: " + e.getMessage(), MediaEntityBuilder.createScreenCaptureFromPath(screenshotPath).build());
+			} catch (IOException ex) {
+				ex.printStackTrace();
+				test.fail("Menu button click validation failed and screenshot capture failed: " + ex.getMessage());
+			}
+			logger.error("Menu button click validation failed", e.getMessage());
+			throw e;
+		} finally {
+			extent.flush();
+			logger.info("Menu button click test execution ended");
+		}
+	}
+	// This test will verify that the menu items are correct and displayed in the menu after clicking the menu button. It depends on the menuButtonClickTest to ensure the menu is open before checking the items.
+	@Test
+	public void verifyMenuItems()
+	{
+		test = extent.createTest("Home Page Menu Items Test");
+		logger.info("Verifying home page menu items");
+
+		try {
+			homePage.clickMenuButton();
+			
+			boolean isMenuCorrect = homePage.isMenuItemsCorrect();
+			Assert.assertTrue(isMenuCorrect, "Menu items are not as expected");
+			test.pass("Home page menu items validated successfully");
+			logger.info("Home page menu items validated successfully");
+		} catch (AssertionError e) {
+			try {
+				String screenshotPath = captureScreenshot("menuItems_failure");
+				test.fail("Menu items validation failed: " + e.getMessage(), MediaEntityBuilder.createScreenCaptureFromPath(screenshotPath).build());
+			} catch (IOException ex) {
+				ex.printStackTrace();
+				test.fail("Menu items validation failed and screenshot capture failed: " + ex.getMessage());
+			}
+			logger.error("Menu items validation failed", e.getMessage());
+			throw e;
+		} finally {
+			extent.flush();
+			logger.info("Home page menu items test execution ended");
+		}
+	}
+	// This test will verify that the menu close button works correctly and hides the menu items. It depends on the menuButtonClickTest to ensure the menu is open before trying to close it.
+	@Test
+	public void verifyMenuCloseButtonClick()
+	{
+		test = extent.createTest("Menu Close Button Test");
+		logger.info("Verifying menu close button functionality");
+
+		try {
+			homePage.clickMenuButton();
+			boolean isMenuClosed =homePage.closeMenu();
+
+			Assert.assertTrue(isMenuClosed, "Menu close button did not work as expected");
+			test.pass("Menu close button validated successfully, menuclose button worked and menu items are hidden");
+			logger.info("Menu close button validated successfully,menuclose button worked and menu items are hidden");
+		} catch (AssertionError e) {
+			try {
+				String screenshotPath = captureScreenshot("menuCloseButton_failure");
+				test.fail("Menu close button validation failed: " + e.getMessage(), MediaEntityBuilder.createScreenCaptureFromPath(screenshotPath).build());
+			} catch (IOException ex) {
+				ex.printStackTrace();
+				test.fail("Menu close button validation failed and screenshot capture failed: " + ex.getMessage());
+			}
+			logger.error("Menu close button validation failed", e.getMessage());
+			throw e;
+		} finally {
+			extent.flush();
+			logger.info("Menu close button test execution ended");
+		}
+	}
+	// This method will run after each test method to clean up the test environment, including closing the browser.
+@AfterMethod
+public void tearDown()
+{
+	driver.quit();
+}
+}

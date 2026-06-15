@@ -19,6 +19,9 @@ public class LoginPage extends BasePage{
 	
 	@FindBy(id="login-button")
 	WebElement loginBtn;
+    
+	@FindBy(css = "[data-test='error']")
+	WebElement loginError;
 	
 	
 	public void login(String un,String pwd)
@@ -26,6 +29,15 @@ public class LoginPage extends BasePage{
 		username.sendKeys(un);
 		password.sendKeys(pwd);
 		loginBtn.click();
+	}
+
+	public String getLoginErrorText()
+	{
+		try {
+			return loginError.getText();
+		} catch (Exception e) {
+			return "";
+		}
 	}
 	
 

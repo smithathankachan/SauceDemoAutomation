@@ -46,3 +46,171 @@
 2026-06-08 17:13:19.125 INFO  com.qa.tests.LoginTest - visual_user Login test execution of started
 2026-06-08 17:13:20.074 INFO  com.qa.tests.LoginTest - Login test is passed
 2026-06-08 17:13:20.145 INFO  com.qa.tests.LoginTest - visual_userLogin test execution ended
+2026-06-08 17:51:58.465 INFO  com.qa.tests.LoginTest - Login test execution started
+2026-06-08 17:51:59.661 INFO  com.qa.tests.LoginTest - Login test is passed
+2026-06-08 17:52:00.667 INFO  com.qa.tests.LoginTest - Login test execution ended
+2026-06-08 17:52:08.551 INFO  com.qa.tests.LoginTest - standard_user Login test execution of started
+2026-06-08 17:52:09.560 INFO  com.qa.tests.LoginTest - Login test is passed
+2026-06-08 17:52:09.781 INFO  com.qa.tests.LoginTest - standard_userLogin test execution ended
+2026-06-08 17:52:14.580 INFO  com.qa.tests.LoginTest - locked_out_user Login test execution of started
+2026-06-08 17:52:15.633 ERROR com.qa.tests.LoginTest - Login test is failed
+2026-06-08 17:52:15.721 INFO  com.qa.tests.LoginTest - locked_out_userLogin test execution ended
+2026-06-08 17:52:21.455 INFO  com.qa.tests.LoginTest - problem_user Login test execution of started
+2026-06-08 17:52:22.536 ERROR com.qa.tests.LoginTest - Login test is failed
+2026-06-08 17:52:22.679 INFO  com.qa.tests.LoginTest - problem_userLogin test execution ended
+2026-06-08 17:52:27.603 INFO  com.qa.tests.LoginTest - performance_glitch_user Login test execution of started
+2026-06-08 17:52:33.636 INFO  com.qa.tests.LoginTest - Login test is passed
+2026-06-08 17:52:33.757 INFO  com.qa.tests.LoginTest - performance_glitch_userLogin test execution ended
+2026-06-08 17:52:38.636 INFO  com.qa.tests.LoginTest - error_user Login test execution of started
+2026-06-08 17:52:39.700 INFO  com.qa.tests.LoginTest - Login test is passed
+2026-06-08 17:52:39.842 INFO  com.qa.tests.LoginTest - error_userLogin test execution ended
+2026-06-08 17:52:44.425 INFO  com.qa.tests.LoginTest - visual_user Login test execution of started
+2026-06-08 17:52:45.360 INFO  com.qa.tests.LoginTest - Login test is passed
+2026-06-08 17:52:45.493 INFO  com.qa.tests.LoginTest - visual_userLogin test execution ended
+2026-06-08 18:03:10.785 INFO  com.qa.tests.LoginTest - Login test execution started
+2026-06-08 18:03:12.115 INFO  com.qa.tests.LoginTest - Login test is passed
+2026-06-08 18:03:13.144 INFO  com.qa.tests.LoginTest - Login test execution ended
+2026-06-08 18:03:20.796 INFO  com.qa.tests.LoginTest - standard_user Login test execution of started
+2026-06-08 18:03:21.764 INFO  com.qa.tests.LoginTest - Login test is passed
+2026-06-08 18:03:21.862 INFO  com.qa.tests.LoginTest - standard_userLogin test execution ended
+2026-06-08 18:03:26.532 INFO  com.qa.tests.LoginTest - locked_out_user Login test execution of started
+2026-06-08 18:03:27.555 ERROR com.qa.tests.LoginTest - Login test is failed
+2026-06-08 18:03:27.635 INFO  com.qa.tests.LoginTest - locked_out_userLogin test execution ended
+2026-06-08 18:03:34.754 INFO  com.qa.tests.LoginTest - problem_user Login test execution of started
+2026-06-08 18:03:35.846 ERROR com.qa.tests.LoginTest - Login test is failed
+2026-06-08 18:03:35.909 INFO  com.qa.tests.LoginTest - problem_userLogin test execution ended
+2026-06-08 18:03:40.708 INFO  com.qa.tests.LoginTest - performance_glitch_user Login test execution of started
+2026-06-08 18:03:46.895 INFO  com.qa.tests.LoginTest - Login test is passed
+2026-06-08 18:03:47.021 INFO  com.qa.tests.LoginTest - performance_glitch_userLogin test execution ended
+2026-06-08 18:03:51.733 INFO  com.qa.tests.LoginTest - error_user Login test execution of started
+2026-06-08 18:03:52.738 INFO  com.qa.tests.LoginTest - Login test is passed
+2026-06-08 18:03:52.844 INFO  com.qa.tests.LoginTest - error_userLogin test execution ended
+2026-06-08 18:03:57.472 INFO  com.qa.tests.LoginTest - visual_user Login test execution of started
+2026-06-08 18:03:58.615 INFO  com.qa.tests.LoginTest - Login test is passed
+2026-06-08 18:03:58.709 INFO  com.qa.tests.LoginTest - visual_userLogin test execution ended
+2026-06-09 12:54:57.049 INFO  com.qa.tests.LoginTest - Invalid Login test execution started
+2026-06-09 12:54:58.543 INFO  com.qa.tests.LoginTest - Invalid Login test passed
+2026-06-09 12:54:59.414 INFO  com.qa.tests.LoginTest - Invalid Login test execution ended
+2026-06-09 12:55:04.289 INFO  com.qa.tests.LoginTest - Login test execution started
+2026-06-09 12:55:05.314 INFO  com.qa.tests.LoginTest - Login test is passed
+2026-06-09 12:55:05.445 INFO  com.qa.tests.LoginTest - Login test execution ended
+2026-06-09 12:55:12.305 INFO  com.qa.tests.LoginTest - standard_user Login test execution of started
+2026-06-09 12:55:13.369 INFO  com.qa.tests.LoginTest - Login test is passed
+2026-06-09 12:55:13.425 INFO  com.qa.tests.LoginTest - standard_userLogin test execution ended
+2026-06-09 12:55:17.927 INFO  com.qa.tests.LoginTest - locked_out_user Login test execution of started
+2026-06-09 12:55:19.128 ERROR com.qa.tests.LoginTest - Login test is failed
+2026-06-09 12:55:19.197 INFO  com.qa.tests.LoginTest - locked_out_userLogin test execution ended
+2026-06-09 12:55:24.014 INFO  com.qa.tests.LoginTest - problem_user Login test execution of started
+2026-06-09 12:55:25.027 ERROR com.qa.tests.LoginTest - Login test is failed
+2026-06-09 12:55:25.083 INFO  com.qa.tests.LoginTest - problem_userLogin test execution ended
+2026-06-09 12:55:30.224 INFO  com.qa.tests.LoginTest - performance_glitch_user Login test execution of started
+2026-06-09 12:55:36.304 INFO  com.qa.tests.LoginTest - Login test is passed
+2026-06-09 12:55:36.373 INFO  com.qa.tests.LoginTest - performance_glitch_userLogin test execution ended
+2026-06-09 12:55:40.188 INFO  com.qa.tests.LoginTest - error_user Login test execution of started
+2026-06-09 12:55:42.123 INFO  com.qa.tests.LoginTest - Login test is passed
+2026-06-09 12:55:42.230 INFO  com.qa.tests.LoginTest - error_userLogin test execution ended
+2026-06-09 12:55:46.788 INFO  com.qa.tests.LoginTest - visual_user Login test execution of started
+2026-06-09 12:55:47.785 INFO  com.qa.tests.LoginTest - Login test is passed
+2026-06-09 12:55:47.864 INFO  com.qa.tests.LoginTest - visual_userLogin test execution ended
+2026-06-09 16:19:14.713 INFO  com.qa.tests.HomePageTest - Verifying home page elements
+2026-06-09 16:39:58.055 INFO  com.qa.tests.HomePageTest - Verifying home page elements
+2026-06-09 16:39:58.185 INFO  com.qa.tests.HomePageTest - App logo is displayed on the home page
+2026-06-09 16:39:58.252 INFO  com.qa.tests.HomePageTest - Page title is as expected: Products
+2026-06-09 16:39:58.287 INFO  com.qa.tests.HomePageTest - Inventory lists are displayed on the home page. Count: 6
+2026-06-09 16:39:59.326 INFO  com.qa.tests.HomePageTest - Home page elements test execution ended
+2026-06-09 16:43:44.824 INFO  com.qa.tests.HomePageTest - Verifying home page elements
+2026-06-09 16:43:44.939 INFO  com.qa.tests.HomePageTest - App logo is displayed on the home page
+2026-06-09 16:43:45.007 ERROR com.qa.tests.HomePageTest - Page title is not as expected
+2026-06-09 16:52:15.688 INFO  com.qa.tests.HomePageTest - Verifying home page elements
+2026-06-09 16:52:15.803 INFO  com.qa.tests.HomePageTest - App logo is displayed on the home page
+2026-06-09 16:52:15.869 ERROR com.qa.tests.HomePageTest - Page title is not as expected
+2026-06-09 17:13:30.701 INFO  com.qa.tests.HomePageTest - Verifying home page elements
+2026-06-09 17:13:31.294 ERROR com.qa.tests.HomePageTest - Home page validation failed
+2026-06-09 17:13:32.269 INFO  com.qa.tests.HomePageTest - Home page elements test execution ended
+2026-06-09 17:17:52.055 INFO  com.qa.tests.HomePageTest - Verifying home page elements
+2026-06-09 17:17:52.269 INFO  com.qa.tests.HomePageTest - Home page elements validated: title='Products', inventoryItems are displayed 6
+2026-06-09 17:17:53.076 INFO  com.qa.tests.HomePageTest - Home page elements test execution ended
+2026-06-12 21:49:32.474 INFO  com.qa.tests.HomePageTest - Verifying menu button click functionality
+2026-06-12 21:49:32.799 INFO  com.qa.tests.HomePageTest - Menu button click validated successfully, menu items are visible
+2026-06-12 21:49:33.749 INFO  com.qa.tests.HomePageTest - Menu button click test execution ended
+2026-06-12 21:49:39.347 INFO  com.qa.tests.HomePageTest - Verifying home page elements
+2026-06-12 21:49:39.652 INFO  com.qa.tests.HomePageTest - Home page elements validated: title='Products', inventoryItems are displayed 6
+2026-06-12 21:49:39.725 INFO  com.qa.tests.HomePageTest - Home page elements test execution ended
+2026-06-12 21:49:44.855 INFO  com.qa.tests.HomePageTest - Verifying menu close button functionality
+2026-06-12 21:50:00.549 ERROR com.qa.tests.HomePageTest - Menu close button validation failed
+2026-06-12 21:50:00.604 INFO  com.qa.tests.HomePageTest - Menu close button test execution ended
+2026-06-12 21:50:06.996 INFO  com.qa.tests.HomePageTest - Verifying home page menu items
+2026-06-12 21:50:07.340 ERROR com.qa.tests.HomePageTest - Menu items validation failed
+2026-06-12 21:50:07.389 INFO  com.qa.tests.HomePageTest - Home page menu items test execution ended
+2026-06-12 21:53:43.070 INFO  com.qa.tests.HomePageTest - Verifying menu button click functionality
+2026-06-12 21:53:43.286 INFO  com.qa.tests.HomePageTest - Menu button click validated successfully, menu items are visible
+2026-06-12 21:53:44.181 INFO  com.qa.tests.HomePageTest - Menu button click test execution ended
+2026-06-12 21:53:50.940 INFO  com.qa.tests.HomePageTest - Verifying home page elements
+2026-06-12 21:53:51.186 INFO  com.qa.tests.HomePageTest - Home page elements validated: title='Products', inventoryItems are displayed 6
+2026-06-12 21:53:51.238 INFO  com.qa.tests.HomePageTest - Home page elements test execution ended
+2026-06-12 21:53:57.993 INFO  com.qa.tests.HomePageTest - Verifying menu close button functionality
+2026-06-12 21:53:59.739 ERROR com.qa.tests.HomePageTest - Menu close button validation failed
+2026-06-12 21:53:59.791 INFO  com.qa.tests.HomePageTest - Menu close button test execution ended
+2026-06-12 21:54:06.112 INFO  com.qa.tests.HomePageTest - Verifying home page menu items
+2026-06-12 21:54:06.706 ERROR com.qa.tests.HomePageTest - Menu items validation failed
+2026-06-12 21:54:06.770 INFO  com.qa.tests.HomePageTest - Home page menu items test execution ended
+2026-06-12 22:09:45.791 INFO  com.qa.tests.HomePageTest - Verifying menu button click functionality
+2026-06-12 22:09:46.294 INFO  com.qa.tests.HomePageTest - Menu button click validated successfully, menu items are visible
+2026-06-12 22:09:47.624 INFO  com.qa.tests.HomePageTest - Menu button click test execution ended
+2026-06-12 22:09:56.315 INFO  com.qa.tests.HomePageTest - Verifying home page elements
+2026-06-12 22:09:56.623 INFO  com.qa.tests.HomePageTest - Home page elements validated: title='Products', inventoryItems are displayed 6
+2026-06-12 22:09:56.688 INFO  com.qa.tests.HomePageTest - Home page elements test execution ended
+2026-06-12 22:10:02.991 INFO  com.qa.tests.HomePageTest - Verifying menu close button functionality
+2026-06-12 22:10:04.883 ERROR com.qa.tests.HomePageTest - Menu close button validation failed
+2026-06-12 22:10:04.939 INFO  com.qa.tests.HomePageTest - Menu close button test execution ended
+2026-06-12 22:10:10.985 INFO  com.qa.tests.HomePageTest - Verifying home page menu items
+2026-06-12 22:10:11.385 ERROR com.qa.tests.HomePageTest - Menu items validation failed
+2026-06-12 22:10:11.430 INFO  com.qa.tests.HomePageTest - Home page menu items test execution ended
+2026-06-12 22:17:16.852 INFO  com.qa.tests.HomePageTest - Verifying menu button click functionality
+2026-06-12 22:17:17.381 INFO  com.qa.tests.HomePageTest - Menu button click validated successfully, menu items are visible
+2026-06-12 22:17:18.639 INFO  com.qa.tests.HomePageTest - Menu button click test execution ended
+2026-06-12 22:17:25.991 INFO  com.qa.tests.HomePageTest - Verifying home page elements
+2026-06-12 22:17:26.195 INFO  com.qa.tests.HomePageTest - Home page elements validated: title='Products', inventoryItems are displayed 6
+2026-06-12 22:17:26.290 INFO  com.qa.tests.HomePageTest - Home page elements test execution ended
+2026-06-12 22:17:32.184 INFO  com.qa.tests.HomePageTest - Verifying menu close button functionality
+2026-06-12 22:17:34.032 ERROR com.qa.tests.HomePageTest - Menu close button validation failed
+2026-06-12 22:17:34.179 INFO  com.qa.tests.HomePageTest - Menu close button test execution ended
+2026-06-12 22:17:40.411 INFO  com.qa.tests.HomePageTest - Verifying home page menu items
+2026-06-12 22:17:40.819 INFO  com.qa.tests.HomePageTest - Home page menu items validated successfully
+2026-06-12 22:17:40.874 INFO  com.qa.tests.HomePageTest - Home page menu items test execution ended
+2026-06-12 22:24:44.086 INFO  com.qa.tests.HomePageTest - Verifying menu button click functionality
+2026-06-12 22:24:44.423 INFO  com.qa.tests.HomePageTest - Menu button click validated successfully, menu items are visible
+2026-06-12 22:24:45.225 INFO  com.qa.tests.HomePageTest - Menu button click test execution ended
+2026-06-12 22:24:52.128 INFO  com.qa.tests.HomePageTest - Verifying home page elements
+2026-06-12 22:24:52.385 INFO  com.qa.tests.HomePageTest - Home page elements validated: title='Products', inventoryItems are displayed 6
+2026-06-12 22:24:52.439 INFO  com.qa.tests.HomePageTest - Home page elements test execution ended
+2026-06-12 22:24:58.883 INFO  com.qa.tests.HomePageTest - Verifying menu close button functionality
+2026-06-12 22:25:00.160 ERROR com.qa.tests.HomePageTest - Menu close button validation failed
+2026-06-12 22:25:00.222 INFO  com.qa.tests.HomePageTest - Menu close button test execution ended
+2026-06-12 22:25:06.364 INFO  com.qa.tests.HomePageTest - Verifying home page menu items
+2026-06-12 22:25:06.827 INFO  com.qa.tests.HomePageTest - Home page menu items validated successfully
+2026-06-12 22:25:06.877 INFO  com.qa.tests.HomePageTest - Home page menu items test execution ended
+2026-06-15 21:13:03.951 INFO  com.qa.tests.HomePageTest - Verifying menu button click functionality
+2026-06-15 21:13:04.296 INFO  com.qa.tests.HomePageTest - Menu button click validated successfully, menu items are visible
+2026-06-15 21:13:05.451 INFO  com.qa.tests.HomePageTest - Menu button click test execution ended
+2026-06-15 21:13:11.408 INFO  com.qa.tests.HomePageTest - Verifying home page elements
+2026-06-15 21:13:11.630 INFO  com.qa.tests.HomePageTest - Home page elements validated: title='Products', inventoryItems are displayed 6
+2026-06-15 21:13:11.701 INFO  com.qa.tests.HomePageTest - Home page elements test execution ended
+2026-06-15 21:13:17.208 INFO  com.qa.tests.HomePageTest - Verifying menu close button functionality
+2026-06-15 21:13:19.202 ERROR com.qa.tests.HomePageTest - Menu close button validation failed
+2026-06-15 21:13:19.355 INFO  com.qa.tests.HomePageTest - Menu close button test execution ended
+2026-06-15 21:13:25.337 INFO  com.qa.tests.HomePageTest - Verifying home page menu items
+2026-06-15 21:13:25.754 INFO  com.qa.tests.HomePageTest - Home page menu items validated successfully
+2026-06-15 21:13:25.845 INFO  com.qa.tests.HomePageTest - Home page menu items test execution ended
+2026-06-15 21:39:58.537 INFO  com.qa.tests.HomePageTest - Verifying menu button click functionality
+2026-06-15 21:39:58.865 INFO  com.qa.tests.HomePageTest - Menu button click validated successfully, menu items are visible
+2026-06-15 21:39:59.915 INFO  com.qa.tests.HomePageTest - Menu button click test execution ended
+2026-06-15 21:40:06.373 INFO  com.qa.tests.HomePageTest - Verifying home page elements
+2026-06-15 21:40:06.568 INFO  com.qa.tests.HomePageTest - Home page elements validated: title='Products', inventoryItems are displayed 6
+2026-06-15 21:40:06.646 INFO  com.qa.tests.HomePageTest - Home page elements test execution ended
+2026-06-15 21:40:12.427 INFO  com.qa.tests.HomePageTest - Verifying menu close button functionality
+2026-06-15 21:40:12.982 INFO  com.qa.tests.HomePageTest - Menu close button validated successfully,menuclose button worked and menu items are hidden
+2026-06-15 21:40:13.064 INFO  com.qa.tests.HomePageTest - Menu close button test execution ended
+2026-06-15 21:40:18.960 INFO  com.qa.tests.HomePageTest - Verifying home page menu items
+2026-06-15 21:40:19.332 INFO  com.qa.tests.HomePageTest - Home page menu items validated successfully
+2026-06-15 21:40:19.405 INFO  com.qa.tests.HomePageTest - Home page menu items test execution ended
