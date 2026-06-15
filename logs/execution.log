@@ -214,3 +214,48 @@
 2026-06-15 21:40:18.960 INFO  com.qa.tests.HomePageTest - Verifying home page menu items
 2026-06-15 21:40:19.332 INFO  com.qa.tests.HomePageTest - Home page menu items validated successfully
 2026-06-15 21:40:19.405 INFO  com.qa.tests.HomePageTest - Home page menu items test execution ended
+2026-06-15 22:15:46.264 INFO  com.qa.tests.HomePageTest - Verifying menu items clickable functionality
+2026-06-15 22:15:46.846 INFO  com.qa.tests.HomePageTest - All menu items are clickable
+2026-06-15 22:15:48.036 INFO  com.qa.tests.HomePageTest - Menu items clickable test execution ended
+2026-06-15 22:17:13.386 INFO  com.qa.tests.HomePageTest - Verifying menu items clickable functionality
+2026-06-15 22:17:13.998 INFO  com.qa.tests.HomePageTest - All menu items are clickable
+2026-06-15 22:17:15.242 INFO  com.qa.tests.HomePageTest - Menu items clickable test execution ended
+2026-06-15 22:18:14.883 INFO  com.qa.tests.HomePageTest - Verifying menu button click functionality
+2026-06-15 22:18:15.339 INFO  com.qa.tests.HomePageTest - Menu button click validated successfully, menu items are visible
+2026-06-15 22:18:16.557 INFO  com.qa.tests.HomePageTest - Menu button click test execution ended
+2026-06-15 22:18:21.919 INFO  com.qa.tests.HomePageTest - Verifying home page elements
+2026-06-15 22:18:22.210 INFO  com.qa.tests.HomePageTest - Home page elements validated: title='Products', inventoryItems are displayed 6
+2026-06-15 22:18:22.269 INFO  com.qa.tests.HomePageTest - Home page elements test execution ended
+2026-06-15 22:18:27.426 INFO  com.qa.tests.HomePageTest - Verifying menu close button functionality
+2026-06-15 22:18:27.971 INFO  com.qa.tests.HomePageTest - Menu close button validated successfully,menuclose button worked and menu items are hidden
+2026-06-15 22:18:28.027 INFO  com.qa.tests.HomePageTest - Menu close button test execution ended
+2026-06-15 22:18:34.244 INFO  com.qa.tests.HomePageTest - Verifying home page menu items
+2026-06-15 22:18:34.702 INFO  com.qa.tests.HomePageTest - Home page menu items validated successfully
+2026-06-15 22:18:34.777 INFO  com.qa.tests.HomePageTest - Home page menu items test execution ended
+2026-06-15 22:18:40.681 INFO  com.qa.tests.HomePageTest - Verifying menu items clickable functionality
+2026-06-15 22:18:41.220 INFO  com.qa.tests.HomePageTest - All menu items are clickable
+2026-06-15 22:18:41.288 INFO  com.qa.tests.HomePageTest - Menu items clickable test execution ended
+2026-06-15 22:19:57.511 INFO  com.qa.tests.HomePageTest - Verifying menu items clickable functionality
+2026-06-15 22:19:58.019 INFO  com.qa.tests.HomePageTest - All menu items are clickable
+2026-06-15 22:19:58.853 INFO  com.qa.tests.HomePageTest - Menu items clickable test execution ended
+2026-06-15 22:20:33.446 INFO  com.qa.tests.HomePageTest - Verifying menu items clickable functionality
+2026-06-15 22:20:33.992 INFO  com.qa.tests.HomePageTest - All menu items are clickable
+2026-06-15 22:20:35.191 INFO  com.qa.tests.HomePageTest - Menu items clickable test execution ended
+2026-06-15 22:45:08.176 INFO  com.qa.tests.HomePageTest - Verifying menu items clickable functionality
+2026-06-15 22:45:08.779 INFO  com.qa.tests.HomePageTest - All menu items are clickable
+2026-06-15 22:45:09.844 INFO  com.qa.tests.HomePageTest - Menu items clickable test execution ended
+2026-06-15 22:56:09.556 INFO  com.qa.tests.HomePageTest - Verifying menu button click functionality
+2026-06-15 22:56:09.941 INFO  com.qa.tests.HomePageTest - Menu button click validated successfully, menu items are visible
+2026-06-15 22:56:10.740 INFO  com.qa.tests.HomePageTest - Menu button click test execution ended
+2026-06-15 22:56:16.358 INFO  com.qa.tests.HomePageTest - Verifying home page elements
+2026-06-15 22:56:16.548 INFO  com.qa.tests.HomePageTest - Home page elements validated: title='Products', inventoryItems are displayed 6
+2026-06-15 22:56:16.636 INFO  com.qa.tests.HomePageTest - Home page elements test execution ended
+2026-06-15 22:56:22.397 INFO  com.qa.tests.HomePageTest - Verifying menu close button functionality
+2026-06-15 22:56:23.001 INFO  com.qa.tests.HomePageTest - Menu close button validated successfully,menuclose button worked and menu items are hidden
+2026-06-15 22:56:23.080 INFO  com.qa.tests.HomePageTest - Menu close button test execution ended
+2026-06-15 22:56:29.013 INFO  com.qa.tests.HomePageTest - Verifying home page menu items
+2026-06-15 22:56:29.424 INFO  com.qa.tests.HomePageTest - Home page menu items validated successfully
+2026-06-15 22:56:29.502 INFO  com.qa.tests.HomePageTest - Home page menu items test execution ended
+2026-06-15 22:56:35.501 INFO  com.qa.tests.HomePageTest - Verifying menu items clickable functionality
+2026-06-15 22:56:36.190 INFO  com.qa.tests.HomePageTest - All menu items are clickable
+2026-06-15 22:56:36.265 INFO  com.qa.tests.HomePageTest - Menu items clickable test execution ended

@@ -142,7 +142,33 @@ wait.until(ExpectedConditions.elementToBeClickable(menuCloseButton));
 		}
 	}
     
-	
+	public boolean isMenuItemsClickable() {
+		// Verify that each menu item is clickable without performing navigation.
+		
+		try {
+			List<WebElement> items = driver.findElements(menuItemsBy);
+			if (items == null || items.isEmpty()) {
+				System.out.println("No menu items found to check.");
+				return false;
+			}
+			WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(5));
+			boolean allClickable = true;
+			for (WebElement item : items) {
+				try {
+					wait.until(ExpectedConditions.elementToBeClickable(item));
+					System.out.println("Menu item is clickable: '" + item.getText().trim() + "'");
+				} catch (Exception ex) {
+					System.out.println("Menu item NOT clickable: '" + item.getText().trim() + "' - " + ex.getMessage());
+					allClickable = false;
+				}
+			}
+			return allClickable;
+		} catch (Exception e) {
+			System.out.println("Error while checking menu items: " + e.getMessage());
+			return false;
+		}
+	}
+		
+	}
 	
 
-}

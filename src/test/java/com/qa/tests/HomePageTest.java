@@ -160,6 +160,35 @@ ExtentTest test;
 			logger.info("Menu close button test execution ended");
 		}
 	}
+	
+	@Test
+	public void verifyMenuItemsClickable()
+	{
+		test = extent.createTest("Menu Items Clickable Test");
+		logger.info("Verifying menu items clickable functionality");
+
+		try {
+			homePage.clickMenuButton();
+			boolean areMenuItemsClickable = homePage.isMenuItemsClickable();
+
+			Assert.assertTrue(areMenuItemsClickable, "Not all menu items are clickable");
+			test.pass("All menu items are clickable");
+			logger.info("All menu items are clickable");
+		} catch (AssertionError e) {
+			try {
+				String screenshotPath = captureScreenshot("menuItemsClickable_failure");
+				test.fail("Menu items clickable validation failed: " + e.getMessage(), MediaEntityBuilder.createScreenCaptureFromPath(screenshotPath).build());
+			} catch (IOException ex) {
+				ex.printStackTrace();
+				test.fail("Menu items clickable validation failed and screenshot capture failed: " + ex.getMessage());
+			}
+			logger.error("Menu items clickable validation failed", e.getMessage());
+			throw e;
+		} finally {
+			extent.flush();
+			logger.info("Menu items clickable test execution ended");
+		}
+	}
 	// This method will run after each test method to clean up the test environment, including closing the browser.
 @AfterMethod
 public void tearDown()
