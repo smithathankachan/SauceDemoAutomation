@@ -259,3 +259,65 @@
 2026-06-15 22:56:35.501 INFO  com.qa.tests.HomePageTest - Verifying menu items clickable functionality
 2026-06-15 22:56:36.190 INFO  com.qa.tests.HomePageTest - All menu items are clickable
 2026-06-15 22:56:36.265 INFO  com.qa.tests.HomePageTest - Menu items clickable test execution ended
+2026-06-21 21:12:44.097 INFO  com.qa.tests.HomePageTest - Verifying About menu item navigation functionality
+2026-06-21 21:12:50.126 INFO  com.qa.tests.HomePageTest - Navigation to About page validated successfully, current URL: https://saucelabs.com/
+2026-06-21 21:29:14.854 INFO  com.qa.tests.HomePageTest - Verifying menu button click functionality
+2026-06-21 21:29:15.205 INFO  com.qa.tests.HomePageTest - Menu button click validated successfully, menu items are visible
+2026-06-21 21:29:16.058 INFO  com.qa.tests.HomePageTest - Menu button click test execution ended
+2026-06-21 21:29:21.459 INFO  com.qa.tests.HomePageTest - Verifying About menu item navigation functionality
+2026-06-21 21:29:25.818 INFO  com.qa.tests.HomePageTest - Navigation to About page validated successfully, current URL: https://saucelabs.com/
+2026-06-21 21:29:31.362 INFO  com.qa.tests.HomePageTest - Verifying home page elements
+2026-06-21 21:29:31.547 INFO  com.qa.tests.HomePageTest - Home page elements validated: title='Products', inventoryItems are displayed 6
+2026-06-21 21:29:31.614 INFO  com.qa.tests.HomePageTest - Home page elements test execution ended
+2026-06-21 21:29:36.785 INFO  com.qa.tests.HomePageTest - Verifying menu close button functionality
+2026-06-21 21:29:37.282 INFO  com.qa.tests.HomePageTest - Menu close button validated successfully,menuclose button worked and menu items are hidden
+2026-06-21 21:29:37.340 INFO  com.qa.tests.HomePageTest - Menu close button test execution ended
+2026-06-21 21:29:42.544 INFO  com.qa.tests.HomePageTest - Verifying home page menu items
+2026-06-21 21:29:42.951 INFO  com.qa.tests.HomePageTest - Home page menu items validated successfully
+2026-06-21 21:29:43.011 INFO  com.qa.tests.HomePageTest - Home page menu items test execution ended
+2026-06-21 21:29:48.252 INFO  com.qa.tests.HomePageTest - Verifying menu items clickable functionality
+2026-06-21 21:29:48.898 INFO  com.qa.tests.HomePageTest - All menu items are clickable
+2026-06-21 21:29:48.949 INFO  com.qa.tests.HomePageTest - Menu items clickable test execution ended
+2026-06-21 21:30:30.485 INFO  com.qa.tests.HomePageTest - Verifying menu button click functionality
+2026-06-21 21:30:30.856 INFO  com.qa.tests.HomePageTest - Menu button click validated successfully, menu items are visible
+2026-06-21 21:30:31.761 INFO  com.qa.tests.HomePageTest - Menu button click test execution ended
+2026-06-21 21:30:37.355 INFO  com.qa.tests.HomePageTest - Verifying About menu item navigation functionality
+2026-06-21 21:30:41.051 INFO  com.qa.tests.HomePageTest - Navigation to About page validated successfully, current URL: https://saucelabs.com/
+2026-06-21 21:30:46.688 INFO  com.qa.tests.HomePageTest - Verifying home page elements
+2026-06-21 21:30:46.942 INFO  com.qa.tests.HomePageTest - Home page elements validated: title='Products', inventoryItems are displayed 6
+2026-06-21 21:30:46.991 INFO  com.qa.tests.HomePageTest - Home page elements test execution ended
+2026-06-21 21:30:52.048 INFO  com.qa.tests.HomePageTest - Verifying menu close button functionality
+2026-06-21 21:30:52.534 INFO  com.qa.tests.HomePageTest - Menu close button validated successfully,menuclose button worked and menu items are hidden
+2026-06-21 21:30:52.587 INFO  com.qa.tests.HomePageTest - Menu close button test execution ended
+2026-06-21 21:30:57.850 INFO  com.qa.tests.HomePageTest - Verifying home page menu items
+2026-06-21 21:30:58.266 INFO  com.qa.tests.HomePageTest - Home page menu items validated successfully
+2026-06-21 21:30:58.344 INFO  com.qa.tests.HomePageTest - Home page menu items test execution ended
+2026-06-21 21:31:04.139 INFO  com.qa.tests.HomePageTest - Verifying menu items clickable functionality
+2026-06-21 21:31:04.804 INFO  com.qa.tests.HomePageTest - All menu items are clickable
+2026-06-21 21:31:04.854 INFO  com.qa.tests.HomePageTest - Menu items clickable test execution ended
+2026-06-21 21:57:45.070 INFO  com.qa.tests.HomePageTest - Verifying menu button click functionality
+2026-06-21 21:57:45.395 INFO  com.qa.tests.HomePageTest - Menu button click validated successfully, menu items are visible
+2026-06-21 21:57:46.402 INFO  com.qa.tests.HomePageTest - Menu button click test execution ended
+2026-06-21 21:57:53.719 INFO  com.qa.tests.HomePageTest - Verifying About menu item navigation functionality
+2026-06-21 21:57:57.733 INFO  com.qa.tests.HomePageTest - Navigation to About page validated successfully, current URL: https://saucelabs.com/
+2026-06-21 21:58:04.607 INFO  com.qa.tests.HomePageTest - Verifying all items menu button functionality
+2026-06-21 21:58:05.217 INFO  com.qa.tests.HomePageTest - All items menu button functionality validated successfully
+2026-06-21 21:58:05.302 INFO  com.qa.tests.HomePageTest - All items menu button functionality test execution ended
+2026-06-21 21:58:11.520 INFO  com.qa.tests.HomePageTest - Verifying home page elements
+2026-06-21 21:58:11.699 INFO  com.qa.tests.HomePageTest - Home page elements validated: title='Products', inventoryItems are displayed 6
+2026-06-21 21:58:11.748 INFO  com.qa.tests.HomePageTest - Home page elements test execution ended
+2026-06-21 21:58:17.873 INFO  com.qa.tests.HomePageTest - Verifying logout functionality
+2026-06-21 21:58:18.487 INFO  com.qa.tests.HomePageTest - Logout functionality validated successfully, current URL: https://www.saucedemo.com/
+2026-06-21 21:58:18.542 INFO  com.qa.tests.HomePageTest - Logout functionality test execution ended
+2026-06-21 21:58:24.495 INFO  com.qa.tests.HomePageTest - Verifying menu close button functionality
+2026-06-21 21:58:25.087 INFO  com.qa.tests.HomePageTest - Menu close button validated successfully,menuclose button worked and menu items are hidden
+2026-06-21 21:58:25.155 INFO  com.qa.tests.HomePageTest - Menu close button test execution ended
+2026-06-21 21:58:31.401 INFO  com.qa.tests.HomePageTest - Verifying home page menu items
+2026-06-21 21:58:31.795 INFO  com.qa.tests.HomePageTest - Home page menu items validated successfully
+2026-06-21 21:58:31.859 INFO  com.qa.tests.HomePageTest - Home page menu items test execution ended
+2026-06-21 21:58:38.177 INFO  com.qa.tests.HomePageTest - Verifying menu items clickable functionality
+2026-06-21 21:58:38.853 INFO  com.qa.tests.HomePageTest - All menu items are clickable
+2026-06-21 21:58:38.943 INFO  com.qa.tests.HomePageTest - Menu items clickable test execution ended
+2026-06-21 21:58:44.990 INFO  com.qa.tests.HomePageTest - Verifying reset menu button functionality
+2026-06-21 21:58:45.619 INFO  com.qa.tests.HomePageTest - Reset menu button functionality validated successfully
+2026-06-21 21:58:45.695 INFO  com.qa.tests.HomePageTest - Reset menu button functionality test execution ended

@@ -1,69 +1,117 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+<testng-results ignored="0" total="9" passed="9" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-06-15T22:56:02 BST" name="Default suite" finished-at="2026-06-15T22:56:36 BST" duration-ms="34803">
+  <suite started-at="2026-06-21T21:57:35 BST" name="Default suite" finished-at="2026-06-21T21:58:46 BST" duration-ms="71235">
     <groups>
     </groups>
-    <test started-at="2026-06-15T22:56:02 BST" name="Default test" finished-at="2026-06-15T22:56:36 BST" duration-ms="34803">
+    <test started-at="2026-06-21T21:57:35 BST" name="Default test" finished-at="2026-06-21T21:58:46 BST" duration-ms="71235">
       <class name="com.qa.tests.HomePageTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:com.qa.tests.HomePageTest@4a067c25]" started-at="2026-06-15T22:56:02 BST" name="setup" finished-at="2026-06-15T22:56:09 BST" duration-ms="7319" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qa.tests.HomePageTest@2baa8d82]" started-at="2026-06-21T21:57:35 BST" name="setup" finished-at="2026-06-21T21:57:44 BST" duration-ms="9619" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="menuButtonClickTest()[pri:0, instance:com.qa.tests.HomePageTest@4a067c25]" started-at="2026-06-15T22:56:09 BST" name="menuButtonClickTest" finished-at="2026-06-15T22:56:10 BST" duration-ms="1246" status="PASS">
+        <test-method signature="menuButtonClickTest()[pri:0, instance:com.qa.tests.HomePageTest@2baa8d82]" started-at="2026-06-21T21:57:45 BST" name="menuButtonClickTest" finished-at="2026-06-21T21:57:46 BST" duration-ms="1401" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- menuButtonClickTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.tests.HomePageTest@4a067c25]" started-at="2026-06-15T22:56:10 BST" name="tearDown" finished-at="2026-06-15T22:56:11 BST" duration-ms="577" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.tests.HomePageTest@2baa8d82]" started-at="2026-06-21T21:57:46 BST" name="tearDown" finished-at="2026-06-21T21:57:48 BST" duration-ms="1632" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:com.qa.tests.HomePageTest@4a067c25]" started-at="2026-06-15T22:56:11 BST" name="setup" finished-at="2026-06-15T22:56:16 BST" duration-ms="5012" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qa.tests.HomePageTest@2baa8d82]" started-at="2026-06-21T21:57:48 BST" name="setup" finished-at="2026-06-21T21:57:53 BST" duration-ms="5662" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="verifyHomePageElements()[pri:0, instance:com.qa.tests.HomePageTest@4a067c25]" started-at="2026-06-15T22:56:16 BST" name="verifyHomePageElements" finished-at="2026-06-15T22:56:16 BST" duration-ms="300" status="PASS">
+        <test-method signature="verifyAboutMenuItemNavigation()[pri:0, instance:com.qa.tests.HomePageTest@2baa8d82]" started-at="2026-06-21T21:57:53 BST" name="verifyAboutMenuItemNavigation" finished-at="2026-06-21T21:57:57 BST" duration-ms="4018" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAboutMenuItemNavigation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.tests.HomePageTest@2baa8d82]" started-at="2026-06-21T21:57:57 BST" name="tearDown" finished-at="2026-06-21T21:57:58 BST" duration-ms="991" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qa.tests.HomePageTest@2baa8d82]" started-at="2026-06-21T21:57:58 BST" name="setup" finished-at="2026-06-21T21:58:04 BST" duration-ms="5863" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyAllItemsMenuItemFunctionality()[pri:0, instance:com.qa.tests.HomePageTest@2baa8d82]" started-at="2026-06-21T21:58:04 BST" name="verifyAllItemsMenuItemFunctionality" finished-at="2026-06-21T21:58:05 BST" duration-ms="700" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAllItemsMenuItemFunctionality -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.tests.HomePageTest@2baa8d82]" started-at="2026-06-21T21:58:05 BST" name="tearDown" finished-at="2026-06-21T21:58:05 BST" duration-ms="622" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qa.tests.HomePageTest@2baa8d82]" started-at="2026-06-21T21:58:05 BST" name="setup" finished-at="2026-06-21T21:58:11 BST" duration-ms="5574" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyHomePageElements()[pri:0, instance:com.qa.tests.HomePageTest@2baa8d82]" started-at="2026-06-21T21:58:11 BST" name="verifyHomePageElements" finished-at="2026-06-21T21:58:11 BST" duration-ms="233" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyHomePageElements -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.tests.HomePageTest@4a067c25]" started-at="2026-06-15T22:56:16 BST" name="tearDown" finished-at="2026-06-15T22:56:17 BST" duration-ms="699" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.tests.HomePageTest@2baa8d82]" started-at="2026-06-21T21:58:11 BST" name="tearDown" finished-at="2026-06-21T21:58:12 BST" duration-ms="866" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:com.qa.tests.HomePageTest@4a067c25]" started-at="2026-06-15T22:56:17 BST" name="setup" finished-at="2026-06-15T22:56:22 BST" duration-ms="5047" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qa.tests.HomePageTest@2baa8d82]" started-at="2026-06-21T21:58:12 BST" name="setup" finished-at="2026-06-21T21:58:17 BST" duration-ms="5224" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="verifyMenuCloseButtonClick()[pri:0, instance:com.qa.tests.HomePageTest@4a067c25]" started-at="2026-06-15T22:56:22 BST" name="verifyMenuCloseButtonClick" finished-at="2026-06-15T22:56:23 BST" duration-ms="691" status="PASS">
+        <test-method signature="verifyLogoutFunctionality()[pri:0, instance:com.qa.tests.HomePageTest@2baa8d82]" started-at="2026-06-21T21:58:17 BST" name="verifyLogoutFunctionality" finished-at="2026-06-21T21:58:18 BST" duration-ms="699" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLogoutFunctionality -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.tests.HomePageTest@2baa8d82]" started-at="2026-06-21T21:58:18 BST" name="tearDown" finished-at="2026-06-21T21:58:19 BST" duration-ms="820" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qa.tests.HomePageTest@2baa8d82]" started-at="2026-06-21T21:58:19 BST" name="setup" finished-at="2026-06-21T21:58:24 BST" duration-ms="5102" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyMenuCloseButtonClick()[pri:0, instance:com.qa.tests.HomePageTest@2baa8d82]" started-at="2026-06-21T21:58:24 BST" name="verifyMenuCloseButtonClick" finished-at="2026-06-21T21:58:25 BST" duration-ms="682" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyMenuCloseButtonClick -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.tests.HomePageTest@4a067c25]" started-at="2026-06-15T22:56:23 BST" name="tearDown" finished-at="2026-06-15T22:56:23 BST" duration-ms="671" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.tests.HomePageTest@2baa8d82]" started-at="2026-06-21T21:58:25 BST" name="tearDown" finished-at="2026-06-21T21:58:25 BST" duration-ms="672" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:com.qa.tests.HomePageTest@4a067c25]" started-at="2026-06-15T22:56:23 BST" name="setup" finished-at="2026-06-15T22:56:29 BST" duration-ms="5252" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qa.tests.HomePageTest@2baa8d82]" started-at="2026-06-21T21:58:25 BST" name="setup" finished-at="2026-06-21T21:58:31 BST" duration-ms="5552" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="verifyMenuItems()[pri:0, instance:com.qa.tests.HomePageTest@4a067c25]" started-at="2026-06-15T22:56:29 BST" name="verifyMenuItems" finished-at="2026-06-15T22:56:29 BST" duration-ms="493" status="PASS">
+        <test-method signature="verifyMenuItems()[pri:0, instance:com.qa.tests.HomePageTest@2baa8d82]" started-at="2026-06-21T21:58:31 BST" name="verifyMenuItems" finished-at="2026-06-21T21:58:31 BST" duration-ms="469" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyMenuItems -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.tests.HomePageTest@4a067c25]" started-at="2026-06-15T22:56:29 BST" name="tearDown" finished-at="2026-06-15T22:56:30 BST" duration-ms="623" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.tests.HomePageTest@2baa8d82]" started-at="2026-06-21T21:58:31 BST" name="tearDown" finished-at="2026-06-21T21:58:32 BST" duration-ms="986" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:com.qa.tests.HomePageTest@4a067c25]" started-at="2026-06-15T22:56:30 BST" name="setup" finished-at="2026-06-15T22:56:35 BST" duration-ms="5365" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qa.tests.HomePageTest@2baa8d82]" started-at="2026-06-21T21:58:32 BST" name="setup" finished-at="2026-06-21T21:58:38 BST" duration-ms="5321" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="verifyMenuItemsClickable()[pri:0, instance:com.qa.tests.HomePageTest@4a067c25]" started-at="2026-06-15T22:56:35 BST" name="verifyMenuItemsClickable" finished-at="2026-06-15T22:56:36 BST" duration-ms="768" status="PASS">
+        <test-method signature="verifyMenuItemsClickable()[pri:0, instance:com.qa.tests.HomePageTest@2baa8d82]" started-at="2026-06-21T21:58:38 BST" name="verifyMenuItemsClickable" finished-at="2026-06-21T21:58:38 BST" duration-ms="769" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyMenuItemsClickable -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.tests.HomePageTest@4a067c25]" started-at="2026-06-15T22:56:36 BST" name="tearDown" finished-at="2026-06-15T22:56:36 BST" duration-ms="574" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.tests.HomePageTest@2baa8d82]" started-at="2026-06-21T21:58:38 BST" name="tearDown" finished-at="2026-06-21T21:58:39 BST" duration-ms="775" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qa.tests.HomePageTest@2baa8d82]" started-at="2026-06-21T21:58:39 BST" name="setup" finished-at="2026-06-21T21:58:44 BST" duration-ms="5253" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyResetAppStateMenuItemFunctionality()[pri:0, instance:com.qa.tests.HomePageTest@2baa8d82]" started-at="2026-06-21T21:58:44 BST" name="verifyResetAppStateMenuItemFunctionality" finished-at="2026-06-21T21:58:45 BST" duration-ms="718" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyResetAppStateMenuItemFunctionality -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.tests.HomePageTest@2baa8d82]" started-at="2026-06-21T21:58:45 BST" name="tearDown" finished-at="2026-06-21T21:58:46 BST" duration-ms="761" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->

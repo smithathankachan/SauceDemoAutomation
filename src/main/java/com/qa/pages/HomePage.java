@@ -41,7 +41,14 @@ public class HomePage extends BasePage {
 	
 	@FindBy(id="react-burger-cross-btn")
 	WebElement menuCloseButton;
-    
+	@FindBy(linkText = "About")
+	WebElement aboutMenuItem;
+    @FindBy(linkText = "Logout")
+	WebElement logoutMenuItem;
+    @FindBy(linkText = "Reset App State")
+    WebElement resetAppStateMenuItem;
+    @FindBy(linkText = "All Items")
+    WebElement allItemsMenuItem;
 
 	
 // Define methods to interact with the page and retrieve information
@@ -168,7 +175,51 @@ wait.until(ExpectedConditions.elementToBeClickable(menuCloseButton));
 			return false;
 		}
 	}
-		
+	
+	//click about menuitem
+	public void clickAboutMenuItem() {
+		try {
+			WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(5));
+			wait.until(ExpectedConditions.elementToBeClickable(aboutMenuItem));
+			aboutMenuItem.click();
+		} catch (Exception e) {
+			System.out.println("Error clicking 'About' menu item: " + e.getMessage());
+		}}
+	
+		//click logout menuitem
+		public void clickLogoutMenuItem() {
+			try {
+			WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(5));
+			wait.until(ExpectedConditions.elementToBeClickable(logoutMenuItem));
+			logoutMenuItem.click();
+		} catch (Exception e) {
+			System.out.println("Error clicking 'Logout' menu item: " + e.getMessage());
+			}
 	}
+		//click resetappstate menuitem
+		public void clickResetAppStateMenuItem() {
+			try {
+				WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(5));
+				wait.until(ExpectedConditions.elementToBeClickable(resetAppStateMenuItem));
+				resetAppStateMenuItem.click();
+			} catch (Exception e) {
+				System.out.println("Error clicking 'Reset App State' menu item: " + e.getMessage());
+			}
+			}
+		
+		//click allitems menuitem
+		public void clickAllItemsMenuItem() {
+			try {
+				WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(5));
+				wait.until(ExpectedConditions.elementToBeClickable(allItemsMenuItem));
+				allItemsMenuItem.click();
+			} catch (Exception e) {
+				System.out.println("Error clicking 'All Items' menu item: " + e.getMessage());
+			}
+		}
+		
+		
+}
+
 	
 
